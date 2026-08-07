@@ -1,0 +1,56 @@
+﻿@model List<EmployeeManagement.Models.Employee>
+
+@{
+    ViewData["Title"] = "Employee List";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<br />
+<h2>Employee List</h2>
+<hr />
+<br />
+
+<table class="table table-bordered table-striped">
+
+    <thead>
+        <tr>
+            <th>ID</th>
+
+            <th>Name</th>
+
+            <th>Email</th>
+
+            <th>Mobile</th>
+
+            <th>Department</th>
+
+            <th>Salary</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+
+                <td>@item.EmployeeId</td>
+
+                <td>@item.EmployeeName</td>
+
+                <td>@item.Email</td>
+
+                <td>@item.Mobile</td>
+
+                <td>@item.Department</td>
+
+                <td>@item.Salary</td>
+
+            </tr>
+        }
+
+    </tbody>
+
+</table>
